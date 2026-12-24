@@ -2,7 +2,6 @@
 
 > Diagnose source data for sound recognition ML
 
-
 ## Pages in this subsection
 
 - [viable](viable.html.md): Diagnose audio and other input data for ML pipelines

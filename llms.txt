@@ -2,14 +2,13 @@
 
 > Diagnose source data for sound recognition ML
 
-
 ## Pages
 
 - [viable](index.html.md): Diagnose source data for sound recognition ML
-- [API reference](api.html.md): | &#96;viable&#96;   | Diagnose audio and other input data for ML pipelines   |
+- [API reference](api.html.md): | viable | Diagnose audio and other input data for ML pipelines |
 - [viable](_autosummary/viable.html.md): Diagnose audio and other input data for ML pipelines
 - [viable.diagnosis](_autosummary/viable.diagnosis.html.md): Support functions to validate datasets
-- [About this build](about-this-build.html.md): This documentation was built on &#42;&#42;2026-11-22 22:31 UTC&#42;&#42; from commit &lt;a href="https://github.com/i2m...
+- [About this build](about-this-build.html.md): This documentation was built on 2026-12-24 01:04 UTC from commit 7f2154b on branch master, for viabl...
 
 ## Optional
 
